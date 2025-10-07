@@ -51,10 +51,10 @@ export default function App() {
 
   const handleLogin = (e) => {
     e.preventDefault();
-    if (loginData.username === 'mylove' && loginData.password === 'iloveyou') {
+    if (loginData.username === 'motubaby' && loginData.password === 'anash') {
       setIsLoggedIn(true);
     } else {
-      alert('Wrong credentials! 💔 Try username: mylove, password: iloveyou');
+      alert('Wrong credentials! 💔');
     }
   };
 
@@ -249,7 +249,7 @@ export default function App() {
           </form>
 
           <p className="login-hint">
-            💡 Hint: username: mylove, password: iloveyou
+            💡 what do i call u 
           </p>
         </div>
       </div>
